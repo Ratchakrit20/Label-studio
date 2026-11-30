@@ -1,5 +1,15 @@
 # Label Studio — เริ่มงาน Safety และ Splitter
 
+## หน้าตรวจคลาสและ Task ID
+
+เปิด Label Studio ตาม Terminal 1 แล้วเปิดอีก terminal ใน conda environment `label-studio`:
+
+```powershell
+python .\labeling\class_review.py
+```
+
+เข้า `http://127.0.0.1:8090` เพื่อเลือกโปรเจกต์และคลาส ดูจำนวน label ค้นหา Task ID หรือชื่อไฟล์ และกด **เปิด Task** เพื่อกลับไปแก้ใน Label Studio. หน้าเว็บอ่านฐานข้อมูลใน `labeling/runtime/label-studio-fresh/` แบบ read-only; กด **รีเฟรชข้อมูล** หลังบันทึก annotation. ใช้ annotation ล่าสุดของแต่ละ task ในการนับคลาส และไม่นับ prediction เป็น label.
+
 ## เริ่มงานแต่ละวัน (เปิดคนละ PowerShell terminal)
 
 เริ่มทุก terminal ที่ `D:\ratchakt\Label-studio` และปล่อย terminal ของบริการที่ใช้เปิดค้างไว้ (`Ctrl+C` เพื่อหยุด) ไม่ต้องติดตั้งแพ็กเกจหรือรัน `connect_models.py` ทุกวัน
