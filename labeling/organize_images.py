@@ -23,7 +23,7 @@ REVIEW = "99_ตรวจสอบเลขท้ายไม่ตรงกต�
 EXTENSIONS = {".jpeg", ".jpg", ".png"}
 
 # ใส่ชื่อโฟลเดอร์งานเพียงจุดเดียว
-JOB_FOLDER_NAME = "2026-11-09"
+JOB_FOLDER_NAME = "2026-12-02"
 
 # ต้นทาง: สคริปต์จะค้นหารูปในโฟลเดอร์ย่อยทุกระดับ
 SOURCE_ROOT = Path(r"E:\ratchakt")
